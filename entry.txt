@@ -1,0 +1,1 @@
+Sorry I fixed the wrong bug; the app still crashes, but now it remembers where you were when it did.
